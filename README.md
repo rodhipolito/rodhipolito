@@ -6,7 +6,7 @@
   for Portugal's largest telecom operator (MEO / Altice Portugal). Python, PostgreSQL and Docker on the side.
 </p>
 
-<p align="center">📍 Lisbon, Portugal (UK time zone) · Open to remote contract &amp; permanent roles with UK, Irish and EU teams · Remote only</p>
+<p align="center">📍 Lisbon, Portugal (UK time zone) · Open to remote contract &amp; permanent roles with UK, Irish and EU teams, or hybrid roles in Lisbon</p>
 
 <p align="center">
   <a href="mailto:rodrigohsilvaa@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -39,7 +39,6 @@
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
