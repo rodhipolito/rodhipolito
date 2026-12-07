@@ -6,7 +6,7 @@
   for Portugal's largest telecom operator (MEO / Altice Portugal). Python, PostgreSQL and Docker on the side.
 </p>
 
-<p align="center">📍 Lisbon, Portugal (UK time zone) · Open to remote contract &amp; permanent roles with UK, Irish and EU teams · Open to relocating to London</p>
+<p align="center">📍 Lisbon, Portugal (UK time zone) · Open to remote contract &amp; permanent roles with UK, Irish and EU teams · Remote only</p>
 
 <p align="center">
   <a href="mailto:rodrigohsilvaa@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
